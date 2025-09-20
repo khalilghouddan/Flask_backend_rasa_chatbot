@@ -1,0 +1,50 @@
+version: "3.1"
+
+stories:
+
+- story: happy path
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: mood_great
+  - action: utter_happy
+
+- story: sad path 1
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: mood_unhappy
+  - action: utter_did_that_help
+  - intent: affirm
+  - action: utter_happy
+
+- story: sad path 2
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: mood_unhappy
+  - action: utter_did_that_help
+  - intent: deny
+  - action: utter_goodbye
+
+
+- story: Demande de chiffrement de disque
+  steps:
+  - intent: disk_krypatge
+  - action: utter_disk_krypatge
+
+- story: demande de document PDF sans spécification
+  steps:
+  - intent: pdf
+  - action: utter_wishDocument
+
+
+- story: demande PDF et infos congé
+  steps:
+  - intent: pdf_specifier_conge
+  - action: utter_send_pdf_conge
+
+- story: demande PDF et infos transfert
+  steps:
+  - intent: pdf_specifier_transfere
+  - action: utter_info_transfert

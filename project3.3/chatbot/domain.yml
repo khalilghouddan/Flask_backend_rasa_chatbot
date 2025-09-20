@@ -1,0 +1,187 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - affirm
+  - deny
+  - mood_great
+  - mood_unhappy
+  - bot_challenge
+  - thanks
+  - disk_krypatge
+  - pdf
+  - pdf_specifier_conge
+  - pdf_specifier_transfere
+
+
+responses:
+  utter_greet:
+    - text: "Bonjour ! Comment puis-je vous aider ?"
+    - text: "Salut ! Que puis-je faire pour toi ?"
+    - text: "Coucou ! Comment ça va aujourd'hui ?"
+
+  utter_goodbye:
+    - text: "Au revoir ! Bonne journée !"
+    - text: "À bientôt ! Prends soin de toi."
+    - text: "Bye ! N'hésite pas à revenir si besoin."
+
+
+
+  utter_thanks:
+    - text: "Avec plaisir 😊"
+    - text: "Pas de problème !"
+    - text: "Je suis là pour ça."
+    - text: "De rien, ravi de vous aider."
+    - text: "Toujours heureux d'aider."
+
+  utter_disk_krypatge:
+    - text: |
+        Voici comment chiffrer ton disque :
+
+        **1. Vérifier ta version de Windows**  
+        BitLocker est inclus dans Windows 10/11 **Pro**, **Enterprise** ou **Education**.  
+        Si tu es sur **Windows Home**, utilise **VeraCrypt** (gratuit) car BitLocker complet n’est pas disponible.  
+
+        ➡ Pour vérifier :  
+        Appuie sur **Windows + R**, tape `winver` et regarde l’édition.
+
+        **2. Chiffrer tout le disque avec BitLocker (Windows Pro et +)**  
+        - Sauvegarde tes données (obligatoire).  
+        - Va dans : **Panneau de configuration → Système et sécurité → Chiffrement de lecteur BitLocker**.  
+        - Trouve ton disque système (**C:**) et clique sur **Activer BitLocker**.  
+        - Choisis : mot de passe ou carte à puce pour déverrouiller.  
+        - Sauvegarde la clé de récupération (imprimer, USB ou compte Microsoft).  
+        - Choisis **Chiffrer tout le lecteur**.  
+        - Si tu comptes déplacer le disque, choisis le mode compatible, sinon laisse par défaut.  
+        - Clique sur **Démarrer le chiffrement**.  
+
+        💡 Après ça, à chaque démarrage, ton PC demandera le mot de passe ou utilisera le TPM.
+
+        **3. Chiffrer tout le disque avec VeraCrypt (Windows Home ou multi-OS)**  
+        - Télécharge VeraCrypt et installe-le.  
+        - Ouvre VeraCrypt → **Système → Chiffrer la partition/le disque système**.  
+        - Sélectionne **Chiffrement normal** et **Chiffrement de tout le disque**.  
+        - Choisis l’algorithme (**AES** recommandé).  
+        - Défini un mot de passe fort.  
+        - Crée le disque de secours (ISO à graver ou USB).  
+        - Lance le test pré-boot.  
+        - Si OK, démarre le chiffrement complet.  
+
+        ⚠ **Conseils de sécurité** :  
+        - Sans ton mot de passe ou clé de récupération, toutes tes données seront perdues.  
+        - Le processus peut prendre plusieurs heures selon la taille du disque.  
+        - Garde ton PC branché au secteur pendant toute l’opération.
+  
+  utter_ask_confirmation:
+  - text: "Veux-tu que je te donne la procédure complète pour chiffrer ton disque ?"
+
+
+
+
+  utter_did_that_help:
+  - text: "Did that help you?"
+
+  utter_happy:
+    - text: "Génial, continue comme ça ! Est-ce que je peux t'aider pour la suite ?"
+    - text: "Super, on avance bien ! Besoin d'un coup de main ?"
+    - text: "Parfait, allons-y ! Tu veux que je t'accompagne pour la suite ?"
+    - text: "Excellent, continuons. As-tu besoin de mon aide ?"
+    - text: "Bravo, on continue ! Puis-je faire quelque chose pour t'aider ?"
+
+
+  utter_iamabot:
+    - text: "Je suis un assistant virtuel propulsé par Rasa. En quoi puis-je vous être utile ?"
+    - text: "Je suis un bot développé avec Rasa. Que puis-je faire pour vous ?"
+    - text: "Je suis un agent conversationnel basé sur Rasa. Comment puis-je vous assister ?"
+    - text: "Je suis un bot propulsé par Rasa, prêt à vous aider. Que souhaitez-vous savoir ?"
+
+
+  utter_comment_puis_je_vous_aider:
+    - text: "Comment puis-je vous aider ?"
+    - text: "Que puis-je faire pour vous aujourd'hui ?"
+    - text: "En quoi puis-je vous être utile ?"
+    - text: "De quoi avez-vous besoin ?"
+    - text: "Que puis-je faire pour vous ?"
+
+
+  utter_wishDocument:
+    - text: "Quel document souhaitez-vous obtenir ? Par exemple : formulaire de congé, document de transfert, etc."
+    - text: "Pouvez-vous préciser le document PDF dont vous avez besoin ?"
+    - text: "De quel document avez-vous besoin ? Je peux vous fournir les formulaires et documents de l’entreprise."
+
+
+  utter_send_pdf_conge:
+    - text: |
+        **Étapes pour demander un congé :**
+        1. **Vérifier votre solde de congés**  
+          Consultez votre bulletin de paie ou l’outil RH pour savoir combien de jours il vous reste.
+
+        2. **Choisir vos dates**  
+          Pensez à l’impact sur votre équipe et évitez les périodes de forte activité.
+
+        3. **Remplir la demande**  
+          Voici le PDF du formulaire de congé : [Télécharger ici](http://localhost:5000/pdf77)
+
+        4. **Transmettre à votre supérieur hiérarchique**  
+          En main propre ou par email.  
+          Si l’entreprise a un service RH, mettez-le en copie.
+
+        5. **Attendre la validation**  
+          Ne considérez pas votre congé comme accepté tant que vous n’avez pas reçu un accord officiel.
+
+        6. **Confirmer et préparer votre absence**  
+          Prévenez vos collègues.  
+          Terminez vos tâches urgentes avant de partir.  
+          Mettez un message d’absence automatique sur votre email si nécessaire.
+
+  utter_info_transfert:
+    - text: |
+        Voici les étapes pour effectuer une demande de transfert :
+
+        1️⃣ **Se renseigner sur les possibilités de transfert**  
+        - Consulter les offres internes ou discuter avec les RH.  
+        - Identifier un poste disponible ou un service où vous souhaitez aller.
+
+        2️⃣ **Informer son supérieur hiérarchique**  
+        - Expliquer votre souhait.  
+        - Discuter des raisons et de l’impact sur votre poste actuel.
+
+        3️⃣ **Remplir une demande officielle de transfert**  
+        - Par formulaire interne (papier ou en ligne).  
+        - 📄 **Télécharger le formulaire de transfert ici : [Formulaire PDF](http://localhost:5000/pdf77)**  
+        - Ou par lettre/mail adressé au service RH et à votre supérieur.
+
+        4️⃣ **Soumettre la demande aux RH**  
+        - Les RH vérifient la disponibilité, votre profil et votre ancienneté.  
+        - Ils consultent le manager du service d’accueil.
+
+        5️⃣ **Entretien de validation**  
+        - Parfois, un entretien avec le responsable du service d’accueil est nécessaire.  
+        - Présentez vos compétences et motivations.
+
+        6️⃣ **Décision et notification**  
+        - Si accepté : vous recevez un document officiel précisant la date et les conditions.  
+        - Si refusé : demandez un retour pour comprendre la décision.
+
+        7️⃣ **Préparation au transfert**  
+        - Terminez vos dossiers en cours.  
+        - Faites un passage de consignes à votre remplaçant.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+session_config:
+  session_expiration_time: 120
+  carry_over_slots_to_new_session: true

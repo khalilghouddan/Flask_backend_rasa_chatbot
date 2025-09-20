@@ -1,0 +1,20 @@
+[
+  {
+    "tag_name": "entity",
+    "ids_to_tags": {
+      "1": "B-document",
+      "2": "I-document",
+      "3": "L-document",
+      "4": "U-document",
+      "0": "O"
+    },
+    "tags_to_ids": {
+      "B-document": 1,
+      "I-document": 2,
+      "L-document": 3,
+      "U-document": 4,
+      "O": 0
+    },
+    "num_tags": 5
+  }
+]

@@ -1,0 +1,167 @@
+version: "3.1"
+nlu:
+- intent: greet
+  examples: |
+    - hi
+    - Bonjour
+    - Salut
+    - Coucou, ca va ?
+    - Hello
+    - Salut tout le monde
+    - Bon matin
+    - Hey
+    - Bonjour a toi
+    - Salut, comment ca va ?
+    - Hello, ca va ?
+
+- intent: goodbye
+  examples: |
+    - Au revoir
+    - a bientot
+    - Bonne journee
+    - a la prochaine
+    - a plus tard
+    - Je dois y aller
+    - On se reparle bientot
+    - Bye
+    - Ciao
+    - Passe une bonne journee
+
+- intent: affirm
+  examples: |
+    - oui
+    - yes
+    - correct
+    - bien sûr
+    - exactement
+    - tout a fait
+    - c’est ca
+    - absolument
+    - d’accord
+    - je confirme
+
+- intent: deny
+  examples: |
+    - no
+    - non
+    - pas du tout
+    - jamais
+    - je ne pense pas
+    - pas vraiment
+    - negatif
+    - absolument pas
+    - certainement pas
+    - hors de question
+
+
+- intent: mood_great
+  examples: |
+    - parfait
+    - super
+    - incroyable
+    - je me sens comme un roi
+    - merveilleux
+    - je me sens tres bien
+    - je vais super bien
+    - je suis incroyable
+    - je vais sauver le monde
+    - hyper motive
+    - extrêmement bien
+    - tellement parfait
+    - tellement bien
+    - tellement parfait
+
+- intent: mood_unhappy
+  examples: |
+    - ma journee a ete horrible
+    - je suis triste
+    - je ne me sens pas tres bien
+    - je suis decu
+    - super triste
+    - je suis tellement triste
+    - triste
+    - tres triste
+    - malheureux
+    - pas bien
+    - pas tres bien
+    - extrêmement triste
+    - tellement triste
+    - tellement triste
+
+- intent: bot_challenge
+  examples: |
+    - es-tu un bot ?
+    - es-tu un humain ?
+    - est-ce que je parle a un bot ?
+    - est-ce que je parle a un humain ?
+
+- intent: thanks
+  examples: |
+    - merci
+    - merci beaucoup
+    - je te remercie
+    - c’est gentil
+    - merci bien
+    - merci infiniment
+    - thanks
+    - thx
+    - thanks a lot
+    - mille mercis
+
+- intent: disk_krypatge
+  examples: |
+    - comment chiffrer mon disque ?
+    - activer le chiffrement du disque
+    - comment proteger mes donnees avec un mot de passe ?
+    - crypter mon disque dur
+    - proteger mon disque dur
+    - comment activer BitLocker ?
+    - securiser mes fichiers
+    - disk encryption
+    - encrypt my disk
+    - proteger mon disque externe
+
+- intent:  pdf
+  examples: |
+    - je veux un pdf
+    - je veux le document
+    - peux-tu m'envoyer le formulaire
+    - donne-moi le fichier
+    - j'ai besoin du pdf
+    - est-ce que je peux avoir le document
+    - envoie-moi le pdf
+    - je voudrais télécharger le formulaire
+    - le pdf s'il te plaît
+    - pourrais-tu m'envoyer le pdf
+
+
+- intent:  pdf_specifier_conge
+  examples: |
+    - je veux un pdf de formulaire de congé
+    - je veux le document de congé
+    - peux-tu m'envoyer le formulaire de congé en pdf
+    - donne-moi le fichier pdf pour demander un congé
+    - j'ai besoin du pdf de congé
+    - est-ce que je peux avoir le document pdf pour le congé
+    - envoie-moi le pdf pour la demande de congé
+    - je voudrais télécharger le formulaire de congé en pdf
+    - le pdf pour la demande de congé s'il te plaît
+    - pourrais-tu m'envoyer le pdf du formulaire de congé
+    - je veux les étapes pour faire une demande de congé
+    - comment faire une demande de congé
+
+- intent:  pdf_specifier_transfere
+  examples: |
+    - je veux un pdf de formulaire de transfert
+    - je veux le document de transfert
+    - peux-tu m'envoyer le formulaire de transfert en pdf
+    - donne-moi le fichier pdf pour demander un transfert
+    - j'ai besoin du pdf de transfert
+    - est-ce que je peux avoir le document pdf pour le transfert
+    - envoie-moi le pdf pour la demande de transfert
+    - je voudrais télécharger le formulaire de transfert en pdf
+    - le pdf pour la demande de transfert s'il te plaît
+    - pourrais-tu m'envoyer le pdf du formulaire de transfert
+    - quelles sont les étapes pour un transfert
+    - comment faire une demande de transfert
+    - peux-tu m'expliquer la procédure de transfert
